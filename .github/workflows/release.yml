@@ -12,7 +12,7 @@ permissions:
   attestations: write  # store the attestation
 
 env:
-  PROJECT: 'RepoLegibility.csproj'
+  PROJECT: 'RepoLegibility/RepoLegibility.csproj'
   APP_NAME: 'RepoLegibility'
   TAG: ${{ github.event.release.tag_name }}
 

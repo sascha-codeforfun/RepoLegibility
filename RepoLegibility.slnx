@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RepoLegibility.Core\RepoLegibility.Core.csproj" />
+  <Project Path="RepoLegibility\RepoLegibility.csproj" />
+  <Project Path="RepoLegibility.Tests\RepoLegibility.Tests.csproj" />
+</Solution>

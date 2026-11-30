@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The scan itself: reading the zip, following the code, the findings, the Overview, the texts of
+       the exports and the PDF writer. No WPF and no Windows-only APIs, so it builds and is tested on any OS. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>RepoLegibility.Core</RootNamespace>
+    <AssemblyName>RepoLegibility.Core</AssemblyName>
+    <!-- The same number as the app's: all three projects go up together. -->
+    <Version>1.0.50</Version>
+    <!-- No commit hash appended to the product version: a build from a git clone matches one from a zip. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <IsPackable>false</IsPackable>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The same implicit usings the WPF app has: WPF removes System.IO. -->
+    <Using Remove="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="RepoLegibility" />
+    <InternalsVisibleTo Include="RepoLegibility.Tests" />
+  </ItemGroup>
+
+</Project>
